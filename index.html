@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bingo do JI02</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="dark-theme">
+    <div class="container">
+        <header>
+            <div class="header-left"></div>
+            <h1>Bingo do JI02</h1>
+            <div class="theme-switch-wrapper">
+                <span id="theme-label">🌙</span>
+                <label class="theme-switch" for="checkbox">
+                    <input type="checkbox" id="checkbox" />
+                    <div class="slider round"></div>
+                </label>
+            </div>
+        </header>
+
+        <div class="main-layout">
+            <div class="control-panel">
+                <div class="config-box">
+                    <label for="max-numbers">Total de Números:</label>
+                    <input type="number" id="max-numbers" value="150" min="10" max="500">
+                </div>
+
+                <div class="display-box">
+                    <div id="current-number">-</div>
+                    <p>Último Sorteado</p>
+                </div>
+
+                <div class="button-group">
+                    <button id="btn-draw" class="btn btn-primary">Sortear Número</button>
+                    <button id="btn-reset" class="btn btn-danger">Reiniciar Jogo</button>
+                </div>
+
+                <div class="stats-box">
+                    <p>Sorteados: <span id="drawn-count">0</span> / <span id="total-count">150</span></p>
+                </div>
+            </div>
+
+            <div class="history-panel">
+                <div class="board-container">
+                    <div class="bingo-column" data-col="B">
+                        <div class="column-header">B</div>
+                        <div class="column-cells" id="col-B"></div>
+                    </div>
+                    <div class="bingo-column" data-col="I">
+                        <div class="column-header">I</div>
+                        <div class="column-cells" id="col-I"></div>
+                    </div>
+                    <div class="bingo-column" data-col="N">
+                        <div class="column-header">N</div>
+                        <div class="column-cells" id="col-N"></div>
+                    </div>
+                    <div class="bingo-column" data-col="G">
+                        <div class="column-header">G</div>
+                        <div class="column-cells" id="col-G"></div>
+                    </div>
+                    <div class="bingo-column" data-col="O">
+                        <div class="column-header">O</div>
+                        <div class="column-cells" id="col-O"></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="sequence-panel">
+                <h3>Ordem de Saída</h3>
+                <div class="sequence-list-container">
+                    <ul id="sequence-list"></ul>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
