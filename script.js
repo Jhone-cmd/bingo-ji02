@@ -26,7 +26,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
 
     function initGame() {
-        maxNumbers = parseInt(maxNumbersInput.value) || 150;
+        maxNumbers = parseInt(maxNumbersInput.value) || 99;
         availableNumbers = Array.from({ length: maxNumbers }, (_, i) => i + 1);
         drawnNumbers = [];
         currentNumberDisplay.textContent = '-';
